@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced CSS Showcase</title>
+<style>
+/* General body setup */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+/* Heading animation */
+h1 {
+    color: #00ffd5;
+    font-size: 3rem;
+    margin-bottom: 40px;
+    text-align: center;
+    animation: slideIn 1.5s ease forwards;
+}
+
+/* CSS card showcase */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Card styles with animation */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+    transition: transform 0.4s, box-shadow 0.4s;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 40px rgba(255, 255, 0, 0.7);
+}
+
+/* Examples of CSS properties */
+.card h2 {
+    color: #ffd700;
+    margin-bottom: 15px;
+}
+.card p {
+    color: #fff;
+    line-height: 1.5;
+}
+
+/* Buttons demo */
+button {
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: none;
+    background: #00ffd5;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffd700;
+    transform: scale(1.1);
+}
+
+/* List styles */
+ul.animated-list, ol.animated-list {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+ul.animated-list li, ol.animated-list li {
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: rgba(0,255,255,0.1);
+    transition: transform 0.3s, background 0.3s;
+}
+
+ul.animated-list li:hover, ol.animated-list li:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,0,0.2);
+}
+
+/* Keyframes */
+@keyframes slideIn {
+    from {opacity: 0; transform: translateY(-40px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Responsive text animation */
+@media (max-width: 600px) {
+    h1 { font-size: 2.2rem; }
+    .card { padding: 20px; }
+}
+</style>
+</head>
+<body>
+<h1>Advanced CSS Showcase</h1>
+
+<div class="card-container">
+    <div class="card">
+        <h2>Color & Background</h2>
+        <p>Demonstrates gradient backgrounds, hover color changes, and shadow effects.</p>
+        <button>Try Me</button>
+    </div>
+    <div class="card">
+        <h2>Padding & Margin</h2>
+        <p>Spacing elements properly with padding and margin for professional layout.</p>
+        <button>Try Me</button>
+    </div>
+    <div class="card">
+        <h2>Font & Text Effects</h2>
+        <p>Use modern fonts, color contrast, and text hover effects for readability.</p>
+        <button>Try Me</button>
+    </div>
+    <div class="card">
+        <h2>Border & Radius</h2>
+        <p>Rounded corners, borders, and animated hover shadows for a modern look.</p>
+        <button>Try Me</button>
+    </div>
+</div>
+
+<!-- Animated Lists -->
+<ul class="animated-list">
+    <li>Hoverable unordered list item 1</li>
+    <li>Hoverable unordered list item 2</li>
+    <li>Hoverable unordered list item 3</li>
+</ul>
+
+<ol class="animated-list">
+    <li>Hoverable ordered list item 1</li>
+    <li>Hoverable ordered list item 2</li>
+    <li>Hoverable ordered list item 3</li>
+</ol>
+
+</body>
+</html>
